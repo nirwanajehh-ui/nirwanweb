@@ -1,0 +1,67 @@
+/* ====== GLOBAL ====== */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* ====== HEADER ====== */
+header {
+  background: #4a90e2;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+/* ====== SECTION TULISAN ====== */
+h2 {
+  font-weight: normal;
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #ccc;
+  margin: 20px 0;
+}
+
+/* ====== GALLERY ====== */
+img {
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* ====== TULISAN MIRING ====== */
+p i u {
+  font-size: 18px;
+  color: #4a90e2;
+  display: block;
+  text-align: center;
+}
+
+/* ====== VIDEO ====== */
+video {
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* ====== AUDIO ====== */
+audio {
+  display: block;
+  margin: 20px auto;
+}
